@@ -25,3 +25,7 @@ All project and experience stacks now have a labeled chip group, readable type, 
 ## Final visual refinement
 
 Desktop hero reduced from approximately 529px to 443px. Replaced Nagarro's tagline asset with an official simpler wordmark and balanced company-logo padding. Removed repeated context and outcomes from expanded Amway, Optum, and Tecnotree detail while retaining confirmed additional implementation facts; expanded copy is 15px desktop/14px mobile. Added locally served Devicon technology icons to project/experience chips and toolkit groups, retaining visible text and hiding decorative icons from screen readers. Icon sources and license are in assets/tech/. Verified icon loading, desktop screenshots, mobile skills layout, and no overflow at 320px/768px. No publication. Screenshots: final-hero.jpg, final-stack.jpg, final-skills.jpg, final-skills-mobile.jpg.
+
+## Expanded verified skills
+
+Expanded the toolkit into six full-width groups, including Hibernate/JPA, Liquibase, Jenkins, Git, Postman, SonarQube, Angular/JavaScript, workflow tools, and architecture capabilities. Employer stacks now follow their specific cv.md technology lines and confirmed contributions. Concourse is listed as HCL technology only; no excluded Concourse-fix claims are introduced. Google Bigtable and Zeebe follow confirmed Optum/Tecnotree facts. No new unconfirmed skills were added. Static checks and 320px wrapping passed; icons loaded. Screenshots: expanded-skills.jpg and expanded-skills-mobile.jpg.

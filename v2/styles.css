@@ -873,3 +873,15 @@ details[open] > summary { color: var(--text); }
   #nagarro .company-logo img { height: 38px; }
   #optum .company-logo { padding: 16px; }
 }
+
+/* Expanded skills stay grouped and use the full content width. */
+.skills-layout { display: block; }
+.toolkit-intro { max-width: 630px; margin-top: 20px; color: var(--muted); font-size: 15px; }
+.skills .expanded-toolkit { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 42px; margin-top: 34px; }
+.skills .expanded-toolkit > div { display: block; min-width: 0; padding-top: 18px; }
+.expanded-toolkit dt { font-size: 14px; margin-bottom: 14px; }
+.tech-icon[src$="github.svg"] { filter: invert(1); }
+@media (max-width: 650px) {
+  .skills .expanded-toolkit { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .toolkit-intro { font-size: 14px; }
+}

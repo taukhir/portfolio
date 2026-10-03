@@ -14,5 +14,14 @@
   "grafana": "https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg",
   "prometheus": "https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg",
   "junit": "https://raw.githubusercontent.com/devicons/devicon/master/icons/junit/junit-original.svg",
-  "jenkins": "https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg"
+  "jenkins": "https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg",
+  "bitbucket": "https://raw.githubusercontent.com/devicons/devicon/master/icons/bitbucket/bitbucket-original.svg",
+  "git": "https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg",
+  "github": "https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg",
+  "gitlab": "https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg",
+  "hibernate": "https://raw.githubusercontent.com/devicons/devicon/master/icons/hibernate/hibernate-original.svg",
+  "javascript": "https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg",
+  "liquibase": "https://raw.githubusercontent.com/devicons/devicon/master/icons/liquibase/liquibase-original.svg",
+  "postman": "https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg",
+  "sonarqube": "https://raw.githubusercontent.com/devicons/devicon/master/icons/sonarqube/sonarqube-original.svg"
 }

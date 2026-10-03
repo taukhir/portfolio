@@ -29,3 +29,12 @@ Desktop hero reduced from approximately 529px to 443px. Replaced Nagarro's tagli
 ## Expanded verified skills
 
 Expanded the toolkit into six full-width groups, including Hibernate/JPA, Liquibase, Jenkins, Git, Postman, SonarQube, Angular/JavaScript, workflow tools, and architecture capabilities. Employer stacks now follow their specific cv.md technology lines and confirmed contributions. Concourse is listed as HCL technology only; no excluded Concourse-fix claims are introduced. Google Bigtable and Zeebe follow confirmed Optum/Tecnotree facts. No new unconfirmed skills were added. Static checks and 320px wrapping passed; icons loaded. Screenshots: expanded-skills.jpg and expanded-skills-mobile.jpg.
+
+
+## Full visual audit and contact refinement
+
+Fixed the navigation contact link's cramped arrow with an explicit SVG, gap, padded shape, hover styling, and 44px hit area. Email has a clear two-line action and balanced arrow; social links use matching spaced SVGs and 44px controls. At 320px hero actions stack with readable 13px labels. Expanded project content now has breathing room beneath its summary.
+
+Reviewed hero/outcomes, project diagram and evidence, all five employer entries/logos, all six skill groups, contact, and footer. Responsive checks at 1440, 1024, 768, 390, and 320px found no page overflow; all six native disclosures opened and closed using Enter, with visible focus and correct chevrons. All images and local fonts loaded after visiting sections, all 27 local link targets passed, and browser warning/error log was empty. This is a focused manual visual and interaction audit, not a formal accessibility certification.
+
+Screenshots: audit-contact-desktop.jpg, audit-contact-mobile.jpg, audit-header-mobile-320.jpg, audit-expanded-mobile.jpg, audit-desktop-full.jpg, and audit-expanded-full.jpg.

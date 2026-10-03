@@ -885,3 +885,31 @@ details[open] > summary { color: var(--text); }
   .skills .expanded-toolkit { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .toolkit-intro { font-size: 14px; }
 }
+
+/* Contact actions share a clear shape, spacing, and accessible hit area. */
+.action-icon { width: 18px; height: 18px; flex: 0 0 18px; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+nav a { gap: 9px; }
+nav .nav-contact { padding: 8px 14px; border: 1px solid #695044; border-radius: 6px; background: #241d19; color: #ffab83; }
+nav .nav-contact:hover { background: #38271f; border-color: var(--orange); color: #ffc2a5; }
+.contact-bottom { align-items: center; }
+.email { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 20px; border: 1px solid #695044; border-radius: 8px; background: #241d19; color: var(--text); letter-spacing: 0; min-width: 0; }
+.email-label { display: block; margin-bottom: 5px; color: var(--orange); font-size: 12px; font-weight: 600; }
+.email-address { font-size: clamp(14px, 1.35vw, 18px); overflow-wrap: anywhere; }
+.email .action-icon { color: var(--orange); }
+.email:hover { border-color: var(--orange); background: #30221c; }
+.social { gap: 12px; flex-wrap: wrap; }
+.social a { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 6px; }
+.social a:hover { border-color: #80604e; background: #211c19; }
+@media (max-width: 650px) {
+  nav { gap: 12px; }
+  nav .nav-contact { padding: 8px 10px; }
+  .email { padding: 16px; width: 100%; }
+}
+@media (max-width: 360px) {
+  nav { gap: 9px; font-size: 11px; }
+  nav .nav-contact { padding: 8px; gap: 6px; }
+  nav .action-icon { width: 14px; height: 14px; flex-basis: 14px; }
+}
+
+@media (max-width: 360px) { .hero-actions { display: flex; flex-direction: column; width: 100%; } .hero-actions .button { width: 100%; font-size: 13px; } }
+.technical-body { padding-top: 20px; }

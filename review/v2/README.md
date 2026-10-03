@@ -13,3 +13,7 @@ Desktop introduction is approximately 529 pixels tall, with outcomes beneath it.
 Screenshots: `desktop.jpg`, `mobile.jpg`, `shopverse.jpg`.
 
 No publication or deployment. Next: user review of V2 before replacing the root page.
+
+## Experience revision
+
+Added five official employer logo assets with source-page provenance. Employer names and clients remain distinct. Each entry now has a prominent title, date range, current-role marker where applicable, project context, and two visible achievements. Deeper implementation detail and technologies remain expandable, with repeated headline bullets removed from those details. All five logo files load correctly; desktop, 390px mobile, 320px mobile, and 768px tablet layouts have no horizontal overflow. Keyboard Enter toggles technical detail. Fonts are bundled locally with OFL licenses, removing a malformed external import and the network dependency. New screenshots: experience-desktop.jpg and experience-mobile.jpg.

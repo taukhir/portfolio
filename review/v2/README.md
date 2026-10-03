@@ -17,3 +17,7 @@ No publication or deployment. Next: user review of V2 before replacing the root 
 ## Experience revision
 
 Added five official employer logo assets with source-page provenance. Employer names and clients remain distinct. Each entry now has a prominent title, date range, current-role marker where applicable, project context, and two visible achievements. Deeper implementation detail and technologies remain expandable, with repeated headline bullets removed from those details. All five logo files load correctly; desktop, 390px mobile, 320px mobile, and 768px tablet layouts have no horizontal overflow. Keyboard Enter toggles technical detail. Fonts are bundled locally with OFL licenses, removing a malformed external import and the network dependency. New screenshots: experience-desktop.jpg and experience-mobile.jpg.
+
+## Stack and disclosure polish
+
+All project and experience stacks now have a labeled chip group, readable type, padding, 10px desktop/8px mobile gaps, and subtle backend/messaging/data/platform accents. Chips wrap without horizontal overflow at 320px. Lists have accessible group/item semantics. All native details summaries now use one SVG chevron: down when closed and rotated up when open. Removed the corrupted minus glyph and duplicate indicator treatment. Enter was checked in both states; the project disclosure was checked too. Reduced-motion preferences suppress the chevron transition. Screenshots: stack-desktop.jpg and stack-mobile.jpg.

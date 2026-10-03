@@ -355,9 +355,7 @@ summary:after {
   color:var(--orange);
   font-size:22px
 }
-details[open]>summary:after {
-  content:'âˆ’'
-}
+details[open]>summary:after { content: none; }
 .technical summary>span {
   display:none
 }
@@ -798,3 +796,54 @@ summary {
   .career-row .career-highlights li { font-size: 13px; }
   .project-context { line-height: 1.6; }
 }
+
+/* Spaced, readable stack chips with quiet category accents. */
+.stack-block { margin-top: 22px; }
+.stack-label { margin: 0 0 12px; color: var(--muted); font-size: 11px; letter-spacing: .09em; text-transform: uppercase; }
+.stack-block .tags { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; }
+.stack-block .tags span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border: 1px solid #3a3d42;
+  border-radius: 7px;
+  background: #1d2024;
+  color: #e1e3e6;
+  font-size: 13px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.stack-block .tags span::before { content: ''; width: 5px; height: 5px; flex-shrink: 0; border-radius: 50%; background: #ff9a6e; }
+.stack-block .tags [data-category="data"]::before { background: #78c8b3; }
+.stack-block .tags [data-category="events"]::before { background: #e9c779; }
+.stack-block .tags [data-category="platform"]::before { background: #a4b4ed; }
+.stack-block .tags [data-category="frontend"]::before { background: #dba0ca; }
+.stack-block .project-stack { margin-top: 0; }
+
+/* A single chevron follows the native details state. */
+summary::after, details[open] > summary::after { content: none; }
+.technical summary > span.disclosure-label { display: inline; }
+.technical summary > span.disclosure-icon, .disclosure-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  border: 1px solid #47413b;
+  border-radius: 6px;
+  color: var(--orange);
+  background: #211c19;
+}
+.disclosure-icon svg { width: 17px; height: 17px; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: transform .18s ease; }
+details[open] > summary .disclosure-icon svg { transform: rotate(180deg); }
+.career-row summary { display: flex; justify-content: space-between; gap: 20px; min-height: 50px; padding: 10px 0; width: 100%; font-size: 13px; border-top: 1px solid var(--line); }
+summary:hover .disclosure-icon { background: #33251e; border-color: var(--orange); }
+details[open] > summary { color: var(--text); }
+.career-row details > .stack-block { margin-bottom: 8px; }
+@media (max-width: 650px) {
+  .stack-block .tags { gap: 8px; }
+  .stack-block .tags span { font-size: 12px; padding: 7px 10px; }
+}
+@media (prefers-reduced-motion: reduce) { .disclosure-icon svg { transition: none; } }

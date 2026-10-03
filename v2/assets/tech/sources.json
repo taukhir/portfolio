@@ -1,0 +1,18 @@
+{
+  "java": "https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg",
+  "spring": "https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg",
+  "quarkus": "https://raw.githubusercontent.com/devicons/devicon/master/icons/quarkus/quarkus-original.svg",
+  "apachekafka": "https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg",
+  "dynamodb": "https://raw.githubusercontent.com/devicons/devicon/master/icons/dynamodb/dynamodb-original.svg",
+  "postgresql": "https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg",
+  "docker": "https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg",
+  "kubernetes": "https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg",
+  "mysql": "https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg",
+  "angular": "https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg",
+  "openapi": "https://raw.githubusercontent.com/devicons/devicon/master/icons/openapi/openapi-original.svg",
+  "cassandra": "https://raw.githubusercontent.com/devicons/devicon/master/icons/cassandra/cassandra-original.svg",
+  "grafana": "https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg",
+  "prometheus": "https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg",
+  "junit": "https://raw.githubusercontent.com/devicons/devicon/master/icons/junit/junit-original.svg",
+  "jenkins": "https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg"
+}

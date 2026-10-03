@@ -21,3 +21,7 @@ Added five official employer logo assets with source-page provenance. Employer n
 ## Stack and disclosure polish
 
 All project and experience stacks now have a labeled chip group, readable type, padding, 10px desktop/8px mobile gaps, and subtle backend/messaging/data/platform accents. Chips wrap without horizontal overflow at 320px. Lists have accessible group/item semantics. All native details summaries now use one SVG chevron: down when closed and rotated up when open. Removed the corrupted minus glyph and duplicate indicator treatment. Enter was checked in both states; the project disclosure was checked too. Reduced-motion preferences suppress the chevron transition. Screenshots: stack-desktop.jpg and stack-mobile.jpg.
+
+## Final visual refinement
+
+Desktop hero reduced from approximately 529px to 443px. Replaced Nagarro's tagline asset with an official simpler wordmark and balanced company-logo padding. Removed repeated context and outcomes from expanded Amway, Optum, and Tecnotree detail while retaining confirmed additional implementation facts; expanded copy is 15px desktop/14px mobile. Added locally served Devicon technology icons to project/experience chips and toolkit groups, retaining visible text and hiding decorative icons from screen readers. Icon sources and license are in assets/tech/. Verified icon loading, desktop screenshots, mobile skills layout, and no overflow at 320px/768px. No publication. Screenshots: final-hero.jpg, final-stack.jpg, final-skills.jpg, final-skills-mobile.jpg.

@@ -847,3 +847,29 @@ details[open] > summary { color: var(--text); }
   .stack-block .tags span { font-size: 12px; padding: 7px 10px; }
 }
 @media (prefers-reduced-motion: reduce) { .disclosure-icon svg { transition: none; } }
+
+/* Final typography and skill-icon refinements. */
+.hero { padding-top: 34px; padding-bottom: 22px; }
+.hero h1 { font-size: clamp(42px, 4.2vw, 56px); margin: 18px 0 22px; }
+.hero h1 > span { margin-top: 8px; }
+.hero .availability { margin-top: 24px; padding-top: 18px; }
+.hero-bottom p { font-size: 16px; line-height: 1.65; }
+.career-row details li { font-size: 15px; line-height: 1.8; }
+.tech-icon { display: block; width: 18px; height: 18px; flex: 0 0 18px; object-fit: contain; }
+.tech-icon[src$="apachekafka.svg"] { filter: invert(1); }
+.stack-block .tags span:has(.tech-icon)::before { display: none; }
+.toolkit-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.toolkit-chip { display: inline-flex; align-items: center; gap: 8px; padding: 5px 9px; border: 1px solid var(--line); border-radius: 6px; background: #1a1c20; font-size: 12px; color: #d5d7da; }
+.toolkit-chip .tech-icon { width: 16px; height: 16px; flex-basis: 16px; }
+#nagarro .company-logo { padding: 8px; }
+#nagarro .company-logo img { height: 48px; }
+#wissen .company-logo { padding: 16px; }
+#optum .company-logo { padding: 20px; }
+@media (max-width: 650px) {
+  .hero { padding-top: 30px; }
+  .hero h1 { font-size: clamp(35px, 9.2vw, 48px); }
+  .hero-bottom p { font-size: 14px; }
+  .career-row details li { font-size: 14px; }
+  #nagarro .company-logo img { height: 38px; }
+  #optum .company-logo { padding: 16px; }
+}

@@ -18,6 +18,18 @@ The site presents:
 - Backend, cloud, data, observability, quality, and leadership skills
 - Engineering principles, working style, resume, and contact links
 
+## Current design (V2)
+
+The root page is the V2 design: standalone HTML and CSS with no JavaScript, locally bundled fonts, and native expandable details. Flow: identity and outcomes, ShopVerse case study, engineering docs, Guess Me side project, experience timeline, toolkit, contact. Link-preview card: `assets/og-card.png`. Print stylesheet included. Review notes and screenshots are in `review/`.
+
+## October 2026 recruiter review
+
+The local revision targets Staff, Lead Backend, and Platform Engineer roles. It keeps the engineering visual system, shortens the hero, consolidates relocation and role fit into one recruiter snapshot, and leads with ShopVerse before the employment timeline. Supporting frontend, documentation, and side-project evidence is expandable.
+
+Nagarro/Amway content follows the confirmed checkout and commerce contributions. Career dates follow career-ops/cv.md; user confirmations take precedence over historical site wording. The PDF and DOCX downloads are exact copies of the supplied 2026-10-03 Staff/Lead Backend revision. The legacy resume builder scripts are historical utilities and must not be used to regenerate the current downloads.
+
+Review notes and desktop/mobile screenshots: `review/2026-10-03/`. This revision is prepared locally; publishing requires user approval.
+
 ## Live Site
 
 **Portfolio:** [https://taukhir.github.io/portfolio/](https://taukhir.github.io/portfolio/)

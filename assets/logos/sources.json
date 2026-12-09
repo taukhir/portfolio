@@ -1,0 +1,27 @@
+{
+  "nagarro": {
+    "asset": "https://www.nagarro.com/hubfs/NagarroWebsiteRedesign-Aug2020/Assets/Images/Nagarro%20green%20logo%20with%20title_opt.svg",
+    "source_page": "https://www.nagarro.com/en",
+    "retrieved": "2026-10-03"
+  },
+  "hcltech": {
+    "asset": "https://www.hcltech.com/themes/custom/hcltech/images/hcltech-logo.svg",
+    "source_page": "https://www.hcltech.com/",
+    "retrieved": "2026-10-03"
+  },
+  "wissen": {
+    "asset": "https://cdn.prod.website-files.com/6448bf6f0640203c982ca15f/6448bf6f06402019562ca4db_Wissen%20Logo%20Blue.png",
+    "source_page": "https://www.wissen.com/",
+    "retrieved": "2026-10-03"
+  },
+  "optum": {
+    "asset": "https://www.optum.com/content/dam/optum4/images/logos/optum-logo-ora-rgb1.svg",
+    "source_page": "https://www.optum.com/en/newsroom/media-resources.html",
+    "retrieved": "2026-10-03"
+  },
+  "tecnotree": {
+    "asset": "https://www.tecnotree.com/wp-content/uploads/2019/04/TT_Logo_150x23mineral.png",
+    "source_page": "https://www.tecnotree.com/",
+    "retrieved": "2026-10-03"
+  }
+}

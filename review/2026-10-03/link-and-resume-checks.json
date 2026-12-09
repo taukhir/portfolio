@@ -1,0 +1,67 @@
+{
+  "local_issues": [],
+  "external_links": [
+    {
+      "url": "https://github.com/taukhir",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/taukhir/shopverse",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/taukhir/shopverse/actions/workflows/docs-site.yml",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/taukhir/shopverse/blob/master/documentation/docs/case-study/COMPLETE-DEMO.mdx",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/taukhir/shopverse/blob/master/documentation/static/img/diagrams/shopverse-architecture-flow.svg",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/taukhir/shopverse/blob/master/shopverse-web/src/app/app.routes.ts",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/taukhir/shopverse/tree/master/documentation",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/taukhir/shopverse/tree/master/documentation/docs/architecture/adr",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/taukhir/shopverse/tree/master/documentation/docs/operations",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/taukhir/shopverse/tree/master/shopverse-web",
+      "status": 200
+    },
+    {
+      "url": "https://guess-me-duo.tauqeerahmed-dev.chatgpt.site",
+      "status": 200
+    },
+    {
+      "url": "https://taukhir.github.io/shopverse/",
+      "status": 200
+    },
+    {
+      "url": "https://www.linkedin.com/in/tauqeer-ahmed-java",
+      "error": "HTTP Error 999: <none>"
+    }
+  ],
+  "resume": {
+    "pdf": {
+      "identical": true,
+      "sha256": "11130e03cf5065b5f59ba1310991673619271f1982741e927b97b01dfb242ee5"
+    },
+    "docx": {
+      "identical": true,
+      "sha256": "814abf233466b2a0bd8b2064cf10fde0a8d1ece7e2ffafbc9f7407fd17876de8"
+    }
+  }
+}

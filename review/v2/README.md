@@ -38,3 +38,7 @@ Fixed the navigation contact link's cramped arrow with an explicit SVG, gap, pad
 Reviewed hero/outcomes, project diagram and evidence, all five employer entries/logos, all six skill groups, contact, and footer. Responsive checks at 1440, 1024, 768, 390, and 320px found no page overflow; all six native disclosures opened and closed using Enter, with visible focus and correct chevrons. All images and local fonts loaded after visiting sections, all 27 local link targets passed, and browser warning/error log was empty. This is a focused manual visual and interaction audit, not a formal accessibility certification.
 
 Screenshots: audit-contact-desktop.jpg, audit-contact-mobile.jpg, audit-header-mobile-320.jpg, audit-expanded-mobile.jpg, audit-desktop-full.jpg, and audit-expanded-full.jpg.
+
+## Docs, side project, contrast and print (2026-12-09)
+
+Added a prominent Engineering docs section (live site + source, screenshot) and a Guess Me side-project section (desktop and mobile screenshots, stack, private-source note); screenshots in `assets/proof/`. Sections renumbered 01-06. Contrast audit: text 15-16:1, muted 7.1-7.7:1, orange accent 7.4-8:1 on the dark surfaces, all above WCAG AA. Added a print stylesheet (light palette, no screenshots/nav, URLs shown after links). No overflow at 1440/768/390/320px. Sitemap lastmod refreshed; it already lists the root and demo URLs.

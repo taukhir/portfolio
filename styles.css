@@ -1637,6 +1637,10 @@ button:focus-visible,
   margin-top: 30px;
 }
 
+.game-project {
+  margin-top: 30px;
+}
+
 .case-study-strip {
   display: grid;
   margin-top: 30px;
@@ -1930,6 +1934,10 @@ button:focus-visible,
 }
 
 .docs-project .project-details {
+  border-right: 1px solid var(--line-dark);
+}
+
+.game-project .project-details {
   border-right: 1px solid var(--line-dark);
 }
 
@@ -2342,6 +2350,14 @@ button:focus-visible,
   background:
     radial-gradient(circle at 18% 16%, rgba(var(--accent-rgb), 0.32), transparent 34%),
     linear-gradient(135deg, #eef2ff 0%, #d5dcef 48%, #bfc8dc 100%);
+}
+
+.game-visual {
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(circle at 82% 84%, rgba(var(--accent-rgb), 0.3), transparent 38%),
+    linear-gradient(135deg, #fff1e8 0%, #f3ddd0 48%, #e4c9ba 100%);
 }
 
 .web-preview {
@@ -3688,7 +3704,8 @@ button:focus-visible,
 
   .web-project .project-details,
   .portfolio-project .project-details,
-  .docs-project .project-details {
+  .docs-project .project-details,
+  .game-project .project-details {
     border-right: 0;
   }
 
@@ -3702,13 +3719,15 @@ button:focus-visible,
 
   .web-project .project-details,
   .portfolio-project .project-details,
-  .docs-project .project-details {
+  .docs-project .project-details,
+  .game-project .project-details {
     order: 1;
   }
 
   .web-project .project-visual,
   .portfolio-project .project-visual,
-  .docs-project .project-visual {
+  .docs-project .project-visual,
+  .game-project .project-visual {
     order: 2;
   }
 
@@ -4514,4 +4533,50 @@ button:focus-visible,
     margin-top: 18px;
     border-color: #bbb;
   }
+}
+
+/* Recruiter review: compact introduction and directly attributed outcomes. */
+.hero { min-height: 560px; padding-top: 132px; padding-bottom: 64px; gap: 48px; }
+.hero h1 { font-size: clamp(44px, 4.5vw, 66px); line-height: 1.06; margin: 22px 0; }
+.hero-copy { font-size: 18px; line-height: 1.65; }
+.metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+a.metric-card { color: inherit; text-decoration: none; }
+a.metric-card > span { color: var(--muted); font-size: 12px; }
+a.metric-card:hover { border-color: var(--accent); }
+.timeline-item { scroll-margin-top: 100px; }
+.section { padding-top: 72px; padding-bottom: 72px; }
+@media (max-width: 1000px) { .hero { min-height: auto; } }
+@media (max-width: 700px) {
+  .hero { padding-top: 128px; padding-bottom: 40px; gap: 28px; }
+  .hero h1 { font-size: 44px; }
+  .hero-system { display: none; }
+  .metrics { grid-template-columns: 1fr; }
+  .section { padding-top: 48px; padding-bottom: 48px; }
+}
+
+.about .metrics { margin-top: 24px; margin-bottom: 40px; }
+.about .section-title { font-size: clamp(32px, 3.2vw, 46px); }
+.supporting-work { margin-top: 36px; border-top: 1px solid var(--line); }
+.supporting-work > summary { padding: 24px 0; font-size: 18px; font-weight: 600; cursor: pointer; }
+.supporting-work > summary::marker { color: var(--accent); }
+.metric-card { min-height: 200px; }
+.metric-card strong { font-size: clamp(44px, 4vw, 60px); margin-top: 18px; }
+.metric-card p { max-width: 260px; }
+.recruiter-snapshot dt, .snapshot-intro span { font-size: 11px; }
+.recruiter-snapshot dd { font-size: 14px; line-height: 1.6; }
+@media (max-width: 700px) { .metric-card { min-height: 170px; } }
+
+/* Keep every recruiter destination visible on narrow screens. */
+@media (max-width: 700px) {
+  .site-nav { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; overflow: visible; }
+  .site-nav a { min-width: 0; padding: 10px 3px; font-size: 10px; text-align: center; white-space: nowrap; }
+}
+.supporting-work > summary:focus-visible, a.metric-card:focus-visible {
+  outline: 3px solid var(--accent); outline-offset: 4px;
+}
+.deep-dive-card { min-width: 0; }
+.deep-dive-card pre { max-width: 100%; overflow-x: auto; }
+@media (max-width: 700px) {
+  .deep-dive-grid { grid-template-columns: minmax(0, 1fr); }
+  .site-nav a { min-height: 44px; display: grid; align-items: center; }
 }

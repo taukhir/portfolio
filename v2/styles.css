@@ -913,3 +913,36 @@ nav .nav-contact:hover { background: #38271f; border-color: var(--orange); color
 
 @media (max-width: 360px) { .hero-actions { display: flex; flex-direction: column; width: 100%; } .hero-actions .button { width: 100%; font-size: 13px; } }
 .technical-body { padding-top: 20px; }
+
+/* Docs and side-project features */
+.docs,.sideproject { padding: 72px 0 8px; }
+.feature-split { display: grid; grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); gap: 48px; align-items: center; }
+.feature-split-reverse { grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); }
+.feature-copy h2 { margin: 0 0 16px; font-family: 'Space Grotesk', Arial, sans-serif; font-size: clamp(30px,3.6vw,46px); line-height: 1.08; }
+.feature-copy p { color: var(--muted); max-width: 52ch; }
+.feature-copy .stack-block { margin-top: 20px; }
+.shot { display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.shot img { display: block; width: 100%; height: auto; }
+.shot:hover, .shot:focus-visible { border-color: var(--orange); }
+.shots { display: grid; grid-template-columns: minmax(0,1fr) 28%; gap: 16px; align-items: end; }
+.shot-phone { border-radius: 18px; }
+@media (max-width: 860px) {
+  .feature-split,.feature-split-reverse { grid-template-columns: 1fr; gap: 28px; }
+  .docs,.sideproject { padding-top: 56px; }
+}
+@media (max-width: 480px) { .shots { grid-template-columns: minmax(0,1fr) 34%; gap: 10px; } }
+
+/* Print */
+@media print {
+  :root { color-scheme: light; --bg:#fff; --surface:#fff; --text:#111; --muted:#444; --orange:#9a3a0a; --line:#bbb; }
+  html, body { background: #fff !important; color: #111 !important; font-size: 11pt; }
+  nav, .skip, .hero-actions, .shot, .architecture, .action-icon, .tech-icon { display: none !important; }
+  section, article, details, .career-row { break-inside: avoid; }
+  .wrap { width: 100% !important; }
+  details > * { display: block !important; }
+  details:not([open]) > :not(summary) { display: block !important; }
+  a { color: #111 !important; text-decoration: underline; }
+  a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 9pt; color: #444; word-break: break-all; }
+  a.email::after, .social a::after, a[href^="mailto"]::after { content: ""; }
+  footer { border-top: 1px solid #bbb; }
+}

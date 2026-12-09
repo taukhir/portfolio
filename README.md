@@ -18,11 +18,19 @@ The site presents:
 - Backend, cloud, data, observability, quality, and leadership skills
 - Engineering principles, working style, resume, and contact links
 
+## October 2026 recruiter review
+
+The local revision targets Staff, Lead Backend, and Platform Engineer roles. It keeps the engineering visual system, shortens the hero, consolidates relocation and role fit into one recruiter snapshot, and leads with ShopVerse before the employment timeline. Supporting frontend, documentation, and side-project evidence is expandable.
+
+Nagarro/Amway content follows the confirmed checkout and commerce contributions. Career dates follow career-ops/cv.md; user confirmations take precedence over historical site wording. The PDF and DOCX downloads are exact copies of the supplied 2026-10-03 Staff/Lead Backend revision. The legacy resume builder scripts are historical utilities and must not be used to regenerate the current downloads.
+
+Review notes and desktop/mobile screenshots: `review/2026-10-03/`. This revision is prepared locally; publishing requires user approval.
+
 ## Live Site
 
 **Portfolio:** [https://taukhir.github.io/portfolio/](https://taukhir.github.io/portfolio/)
 
-**Live engineering docs:** [https://taukhir.github.io/shopverse/](https://taukhir.github.io/shopverse/)
+**Live engineering docs:** [https://taukhir.github.io/shopverse-docs/](https://taukhir.github.io/shopverse-docs/)
 
 **Static ShopVerse demo:** [https://taukhir.github.io/portfolio/shopverse-demo.html](https://taukhir.github.io/portfolio/shopverse-demo.html)
 
@@ -57,7 +65,7 @@ required. GitHub Pages serves the repository files directly over HTTPS.
 | Project | What the portfolio shows |
 | --- | --- |
 | [ShopVerse](https://github.com/taukhir/shopverse) | Java/Spring Microservices architecture, Kafka choreography SAGA, security, observability, CI, Docker, and documented trade-offs |
-| [ShopVerse Live Docs](https://taukhir.github.io/shopverse/) | Docusaurus knowledge base for architecture, reliability, security, operations, runbooks, and interview preparation |
+| [ShopVerse Live Docs](https://taukhir.github.io/shopverse-docs/) | Docusaurus knowledge base for architecture, reliability, security, operations, runbooks, and interview preparation |
 | [ShopVerse Static Demo](https://taukhir.github.io/portfolio/shopverse-demo.html) | Reviewable storefront, checkout, order, and admin flow when backend services are not running |
 | [ShopVerse Web](https://github.com/taukhir/shopverse/tree/master/shopverse-web) | Angular 22 commerce client with storefront, catalog, cart, checkout, orders, account, auth guards, HTTP interceptor, and admin operations screens |
 | Engineering Portfolio | This static GitHub Pages site, including responsive layout, accessibility, SEO, theme controls, recruiter narrative, and project storytelling |
@@ -186,7 +194,7 @@ Before publishing:
 
 - [GitHub profile repository](https://github.com/taukhir/taukhir)
 - [ShopVerse Microservices platform](https://github.com/taukhir/shopverse)
-- [ShopVerse live documentation](https://taukhir.github.io/shopverse/)
+- [ShopVerse live documentation](https://taukhir.github.io/shopverse-docs/)
 - [ShopVerse static demo](https://taukhir.github.io/portfolio/shopverse-demo.html)
 - [ShopVerse Web Angular client](https://github.com/taukhir/shopverse/tree/master/shopverse-web)
 

@@ -182,6 +182,10 @@ if (!prefersReducedMotion) {
 
         const card = entry.target;
         const value = card.querySelector("[data-count]");
+        if (!value) {
+          metricObserver.unobserve(card);
+          return;
+        }
         const target = Number(value.dataset.count);
         const duration = 1050;
         const startTime = performance.now();

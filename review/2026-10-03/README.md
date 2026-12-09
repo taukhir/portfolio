@@ -7,10 +7,10 @@ Local preview: http://127.0.0.1:8765/
 - Compact dark/orange hero; employer-attributed outcomes appear immediately below it.
 - One recruiter snapshot for current role, target roles, stack, and employer-sponsored GCC relocation.
 - ShopVerse first, with architecture, source, ADR, operations/runbook, documentation, and static demo access. Supporting projects remain available in an expandable section.
-- Correct Staff Engineer title and confirmed Amway promotion, forwarded-IP/event propagation, shared-stock, JsonNullable audit, API-contract, architecture-feasibility, and code-review contributions. No POC or Amway analytics claims.
-- Correct HCL critical/high CVE wording, Morgan Stanley package-template automation, Optum IRIS/Falcon and Java 11, Tecnotree DCBS/DLM/PMS attribution and Java 8/11. All five career date ranges preserved.
+- Correct Staff Engineer title and confirmed client-project promotion, forwarded-IP/event propagation, shared-stock, JsonNullable audit, API-contract, architecture-feasibility, and code-review contributions. No POC or Amway analytics claims.
+- Correct HCL critical/high CVE wording, banking-client package-template automation, Optum IRIS/Falcon and Java 11, Tecnotree DCBS/DLM/PMS attribution and Java 8/11. All five career date ranges preserved.
 - No testimonials supplied in authoritative materials; no recommendations added.
-- Downloaded PDF/DOCX match the supplied dated revision byte for byte. All three PDF pages visually reviewed. The supplied resume expresses some Morgan Stanley outcomes qualitatively; website metric wording follows confirmed cv.md facts.
+- Downloaded PDF/DOCX match the supplied dated revision byte for byte. All three PDF pages visually reviewed. The supplied resume expresses some banking-client outcomes qualitatively; website metric wording follows confirmed cv.md facts.
 - Removed the publicly unavailable Guess Me source link (404); retained its working demo.
 
 ## Verification
